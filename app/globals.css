@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ======== stream css overrides ======== */
+.str-video__call-stats {
+  max-width: 500px;
+  position: relative;
+}
+
+.str-video__speaker-layout__wrapper {
+  max-height: 700px;
+}
+
+.str-video__participant-details {
+  color: white;
+}
+
+.str-video__menu-container {
+  color: white;
+}
+
+.str-video__notification {
+  color: white;
+}
+
+.str-video__participant-list {
+  background-color: #1c1f2e;
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  height: 100%;
+}
+
+.str-video__call-controls__button {
+  height: 40px;
+}
+
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.glassmorphism2 {
+  background: rgba(18, 17, 17, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* ==== clerk class override ===== */
+
+.cl-userButtonPopoverActionButtonIcon {
+  color: white;
+}
+
+.cl-logoBox {
+  height: 40px;
+}
+.cl-dividerLine {
+  background: #252a41;
+  height: 2px;
+}
+
+.cl-socialButtonsIconButton {
+  border: 3px solid #565761;
+}
+
+.cl-internal-wkkub3 {
+  color: white;
+}
+.cl-userButtonPopoverActionButton {
+  color: white;
+}
+
+/* =============================== */
+
+@layer utilities {
+  .flex-center {
+    @apply flex justify-center items-center;
+  }
+
+  .flex-between {
+    @apply flex justify-between items-center;
+  }
+}
+
+/* animation */
+
+.show-block {
+  width: 100%;
+  max-width: 350px;
+  display: block;
+  animation: show 0.7s forwards linear;
+}
+
+@keyframes show {
+  0% {
+    animation-timing-function: ease-in;
+    width: 0%;
+  }
+
+  100% {
+    animation-timing-function: ease-in;
+    width: 100%;
+  }
+}
+
+.react-datepicker {
+  background-color: #1c1f2e !important;
+  border: 1px solid #2a2d3d !important;
+  color: white !important;
+  font-family: inherit;
+}
+
+.react-datepicker__header {
+  background-color: #1c1f2e !important;
+  border-bottom: 1px solid #2a2d3d !important;
+}
+
+.react-datepicker__month-container {
+  background-color: #1c1f2e !important;
+}
+
+.react-datepicker__time-container {
+  background-color: #1c1f2e !important;
+  border-left: 1px solid #2a2d3d !important;
+}
+
+.react-datepicker__time {
+  background-color: #1c1f2e !important;
+}
+
+.react-datepicker__time-box {
+  background-color: #1c1f2e !important;
+}
+
+.react-datepicker__time-list {
+  background-color: #1c1f2e !important;
+}
+
+.react-datepicker__time-list-item {
+  background-color: #1c1f2e !important;
+  color: white !important;
+}
+
+.react-datepicker__current-month,
+.react-datepicker-time__header,
+.react-datepicker__day-name,
+.react-datepicker__day {
+  color: white !important;
+}
+
+.react-datepicker__day:hover,
+.react-datepicker__time-list-item:hover {
+  background-color: #0e78f9 !important;
+  color: white !important;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected,
+.react-datepicker__time-list-item--selected {
+  background-color: #0e78f9 !important;
+  color: white !important;
+}
+
+.react-datepicker__day--outside-month {
+  color: #6b7280 !important;
+}
+
+.react-datepicker__triangle {
+  display: none;
+}
+
+/* ======== iyzico checkout / 3D Secure ======== */
+.iyzico-checkout {
+  position: relative;
+  width: 100%;
+  background: #ffffff;
+}
+
+.iyzico-checkout iframe {
+  width: 100% !important;
+  min-height: 560px !important;
+  border: 0 !important;
+  border-radius: 0 0 16px 16px;
+  background: #ffffff;
+}
+
+.iyzico-checkout #iyzipay-checkout-form,
+.iyzico-checkout .iyzico-checkout-form {
+  width: 100% !important;
+}
+
